@@ -1,0 +1,192 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* App container */
+.app {
+  padding: 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 24px;
+  gap: 6px;
+}
+
+.header h1 {
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1.1;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.header p {
+  color: #7f8c8d;
+  margin: 0;
+  line-height: 1.2;
+  font-size: 18px;
+}
+
+/* Form */
+.add-form {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.add-form h2 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 180px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #3498db;
+}
+
+.form-group button {
+  padding: 10px 16px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.form-group button:hover {
+  background: #2980b9;
+}
+
+/* Table */
+.table-container {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.student-table th {
+  background: #3498db;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.student-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.student-row:hover {
+  background: #f9f9f9;
+}
+
+/* Score */
+.score-cell {
+  font-weight: bold;
+}
+
+/* Status */
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status.pass {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.fail {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Input */
+.score-input {
+  width: 70px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Empty message */
+td[colspan] {
+  padding: 20px;
+  font-style: italic;
+  color: #777;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .app {
+    padding: 12px;
+  }
+
+  .header h1 {
+    font-size: 34px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+
+  .form-group {
+    flex-direction: column;
+  }
+
+  .form-group input,
+  .form-group button {
+    width: 100%;
+  }
+
+  .score-input {
+    width: 100%;
+  }
+
+  .table-container {
+    padding: 10px;
+  }
+}
